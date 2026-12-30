@@ -1,7 +1,6 @@
 # CSE-1102 — Lab 01: Introduction to Python and Programming Environment
 
-Solutions for Lab 01 of the CSE-1102 Foundation of Computer Programming
-Lab manual (State University of Bangladesh, Fall 2026).
+Python solutions for Lab 01 of the CSE-1102 Foundation of Computer Programming course, covering variables, arithmetic, input/output and simple problem solving.
 
 | File | Task |
 |---|---|
@@ -14,9 +13,14 @@ Lab manual (State University of Bangladesh, Fall 2026).
 | `lab01_C2.py` | C2 - Sum of N Numbers on One Line |
 | `lab01_P1.py` | P1 - Compound Interest (Post-lab) |
 | `lab01_P2.py` | P2 - Name Tag (Post-lab) |
-| `lab01_debug.py` | Debug 1-3 (Section 12 debugging exercises, fixed) |
+| `lab01_debug.py` | Debug 1-3 (debugging exercises, fixed) |
 
-Every file's output was verified against the sample input/output pairs
-and the expected test cases in Section 11 of the manual.
+## How to run
 
-Roll number (UG02-71-26-013) is already filled in every file header.
+Each file runs on its own with Python 3, for example:
+
+```bash
+python lab01_A1.py
+```
+
+Every file's output was verified against sample input/output pairs and expected test cases.
